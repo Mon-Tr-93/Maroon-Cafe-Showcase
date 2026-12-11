@@ -1,4 +1,4 @@
-# Maroon Café ☕
+# Maroon Café
 
 The website of **Maroon Café**, the first online coffee shop in southern Iraq. Customers browse the menu, pick their drinks and send the whole order on WhatsApp in one tap: no app and no account.
 
