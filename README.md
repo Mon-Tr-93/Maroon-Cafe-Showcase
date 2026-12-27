@@ -2,7 +2,7 @@
 
 The website of **Maroon Café**, the first online coffee shop in southern Iraq. Customers browse the menu, add drinks to the cart and send the whole order on WhatsApp in one tap: no app and no account.
 
-[Open the live site](https://maroon-cafe.mobserver.dev)
+[Open the live site](https://maroon-cafe.montrx.net)
 
 ![Maroon Café on desktop](preview.png)
 
